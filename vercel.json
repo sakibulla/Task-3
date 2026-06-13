@@ -1,0 +1,8 @@
+{
+    "rewrites": [
+        {
+            "source": "/hasanfahmidul2002_gmail_com",
+            "destination": "/api/hasanfahmidul2002_gmail_com"
+        }
+    ]
+}
